@@ -1,0 +1,249 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Apple SD Gothic Neo", "Malgun Gothic", "맑은 고딕", sans-serif;
+  background: linear-gradient(135deg, #e0f2fe 0%, #fef3c7 100%);
+  min-height: 100vh;
+  color: #1f2937;
+  padding: 20px;
+  line-height: 1.7;
+}
+
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+header {
+  text-align: center;
+  margin: 24px 0 32px;
+}
+
+h1 {
+  font-size: 2rem;
+  color: #0369a1;
+}
+
+.subtitle {
+  margin-top: 8px;
+  color: #4b5563;
+  font-size: 1.05rem;
+}
+
+.search-box {
+  background: #fff;
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.levels {
+  display: flex;
+  gap: 10px;
+}
+
+.level-btn {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid #e5e7eb;
+  background: #f9fafb;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.level-btn:hover {
+  border-color: #38bdf8;
+}
+
+.level-btn.active {
+  background: #0ea5e9;
+  border-color: #0ea5e9;
+  color: #fff;
+}
+
+.input-row {
+  display: flex;
+  gap: 10px;
+}
+
+#query {
+  flex: 1;
+  padding: 14px 16px;
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
+  font-size: 1.05rem;
+}
+
+#query:focus {
+  outline: none;
+  border-color: #0ea5e9;
+}
+
+#searchBtn {
+  padding: 14px 22px;
+  background: #f59e0b;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s;
+}
+
+#searchBtn:hover {
+  background: #d97706;
+}
+
+#searchBtn:disabled {
+  background: #d1d5db;
+  cursor: not-allowed;
+}
+
+.result {
+  margin-top: 24px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* 네이버 원본 결과 카드 */
+.source-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px 24px;
+  margin-bottom: 14px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+.source-card h3 {
+  color: #1f2937;
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+.source-card p {
+  color: #374151;
+  margin-bottom: 12px;
+}
+
+.source-card a {
+  color: #0ea5e9;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.source-card a:hover {
+  text-decoration: underline;
+}
+
+/* 쉽게 바꾸기 안내 박스 */
+.simplify-box {
+  background: #fffbeb;
+  border: 2px dashed #f59e0b;
+  border-radius: 16px;
+  padding: 20px;
+  margin: 8px 0 20px;
+}
+
+.simplify-label {
+  font-weight: 700;
+  color: #b45309;
+  margin-bottom: 14px;
+  text-align: center;
+}
+
+.loading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  justify-content: center;
+  padding: 32px;
+  color: #6b7280;
+  font-size: 1.05rem;
+}
+
+.spinner {
+  width: 28px;
+  height: 28px;
+  border: 4px solid #e0f2fe;
+  border-top-color: #0ea5e9;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.error {
+  background: #fee2e2;
+  color: #b91c1c;
+  padding: 16px 20px;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.explanation {
+  background: #fff;
+  border-radius: 20px;
+  padding: 28px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.explanation h2 {
+  color: #0369a1;
+  margin-bottom: 14px;
+  font-size: 1.4rem;
+}
+
+#explanationText {
+  font-size: 1.15rem;
+  white-space: pre-wrap;
+}
+
+.sources {
+  margin-top: 16px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 16px 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.sources summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: #4b5563;
+}
+
+.sources ul {
+  margin-top: 12px;
+  padding-left: 18px;
+}
+
+.sources li {
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+  color: #4b5563;
+}
+
+.sources a {
+  color: #0ea5e9;
+  text-decoration: none;
+}
+
+.sources a:hover {
+  text-decoration: underline;
+}
